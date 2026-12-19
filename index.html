@@ -522,11 +522,12 @@
   @media (max-width:900px){ .proof-grid{ grid-template-columns: repeat(2,1fr); } }
   @media (max-width:560px){ .proof-grid{ grid-template-columns: 1fr; } }
   .proof-slot{
-    border: 1px dashed rgba(201,162,39,0.3);
+    border: 1px solid rgba(201,162,39,0.3);
     border-radius: var(--radius);
     padding: 20px 18px;
-    background: rgba(201,162,39,0.02);
+    background: rgba(201,162,39,0.04);
   }
+  .proof-slot a{ color: var(--gold-light); }
   .proof-icon{
     width:32px; height:32px; border-radius:50%;
     border:1px solid rgba(201,162,39,0.4);
@@ -810,31 +811,25 @@
 
     <div class="proof-grid reveal">
       <div class="proof-slot">
-        <div class="proof-icon">▶</div>
-        <h3>Video demostrativo</h3>
-        <p>Aquí mostraremos el catálogo funcionando en tiempo real, apenas grabemos el primero.</p>
+        <div class="proof-icon">↗</div>
+        <h3>Ejemplo real en vivo</h3>
+        <p><a href="https://arteenlomillo.com" target="_blank" rel="noopener">Arteenlomillo.com</a> — bordado artesanal de Nacajuca, Tabasco, con su catálogo en línea y precios claros. Entra y míralo funcionando.</p>
+      </div>
+      <div class="proof-slot">
+        <div class="proof-icon">✓</div>
+        <h3>La dueña lo actualiza sola</h3>
+        <p>Desde su panel cambia piezas, fotos y precios sin tocar código. Los cambios se ven en el sitio en cuanto recargas la página.</p>
       </div>
       <div class="proof-slot">
         <div class="proof-icon">◧</div>
-        <h3>Capturas reales</h3>
-        <p>Espacio reservado para mostrar el sitio de tu negocio (o el de nuestro primer cliente) en su celular.</p>
+        <h3>Pedidos por WhatsApp</h3>
+        <p>El cliente elige en el catálogo y pide directo por WhatsApp, sin fotos borrosas ni "precio por DM".</p>
       </div>
       <div class="proof-slot">
-        <div class="proof-icon">↗</div>
-        <h3>Caso de éxito</h3>
-        <p>Antes/después de un negocio real: cuántos pedidos recibía por WhatsApp vs. cuántos recibe con su catálogo.</p>
+        <div class="proof-icon">⚡</div>
+        <h3>Rápido en el celular</h3>
+        <p>Catálogo optimizado para abrir en segundos, aunque la señal del cliente no sea la mejor.</p>
       </div>
-      <div class="proof-slot">
-        <div class="proof-icon">#</div>
-        <h3>Cifras del negocio</h3>
-        <p>Pedidos procesados, tiempo ahorrado, negocios atendidos — se irán llenando conforme crezcamos.</p>
-      </div>
-    </div>
-
-    <div class="testimonial-slot reveal">
-      <div class="ts-quote-mark">"</div>
-      <p class="ts-text">Aquí va la primera reseña de un cliente real de Búho's Software.</p>
-      <p class="ts-caption">Espacio reservado para tu testimonio — en cuanto entregamos el primer catálogo, lo actualizamos con tu experiencia real.</p>
     </div>
   </div>
 </section>
